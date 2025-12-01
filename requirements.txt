@@ -1,0 +1,14 @@
+Pillow
+requests
+matplotlib
+numpy
+pandas
+beautifulsoup4
+nltk
+seaborn
+scikit-learn
+scipy
+plotly
+gensim
+keras
+tensorflow
