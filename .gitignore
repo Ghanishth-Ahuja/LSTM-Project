@@ -4,3 +4,5 @@ main.py
 LSTM_forecast.py
 LSTM_forecast_year.py
 venv
+product_w2v_visual.py
+productBoW.py
